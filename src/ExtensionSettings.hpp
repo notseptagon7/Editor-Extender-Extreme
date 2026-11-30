@@ -1,7 +1,6 @@
 #pragma once
 
 #include <Geode/Geode.hpp>
-#include <alphalaneous.good_grid/include/DrawGridAPI.hpp>
 
 using namespace geode::prelude;
 
