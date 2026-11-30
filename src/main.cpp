@@ -7,7 +7,6 @@
 #include <Geode/modify/SetupSmartBlockLayer.hpp>
 #include "ExtensionSettings.hpp"
 
-#include <alphalaneous.good_grid/include/DrawGridAPI.hpp>
 
 using namespace geode::prelude;
 
