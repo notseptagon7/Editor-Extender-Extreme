@@ -360,7 +360,7 @@ class $modify(MyEditorUI, EditorUI) {
 
 					float delta = original->getRotation() - pastedObj->getRotation();
 					if (delta != 0.f && static_cast<int>(delta) % 90 == 0) {
-						rotateObjects(pasted, delta, {0.f, 0.f});
+						rotateObjects(pasted, delta, {0.f, 0.f}, false);
 					}
 					break;
 				}
